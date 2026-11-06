@@ -811,7 +811,6 @@ color_linear_to_srgb :: proc(c: f32) -> f32 {
 /*
 Converts an sRGB component to linear light.
 */
-@(private)
 color_srgb_to_linear :: proc(c: f32) -> f32 {
 	if c <= 0.04045 {
 		return c / 12.92
